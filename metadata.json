@@ -1,0 +1,6 @@
+{
+  "name": "CG Bienes Raíces",
+  "description": "Venta y renta de propiedades residenciales, comerciales e industriales en Querétaro, junto con gestoría integral de permisos y licencias operativas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

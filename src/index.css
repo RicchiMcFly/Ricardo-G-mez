@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-navy-950: #080c12;
+  --color-navy-900: #0c121a;
+  --color-navy-850: #111924;
+  --color-navy-800: #141d29;
+  --color-navy-750: #192433;
+  --color-navy-700: #1f2d40;
+
+  --color-gold-100: #f6ebc8;
+  --color-gold-200: #f3e2ad;
+  --color-gold-400: #cfa857;
+  --color-gold-500: #b88e3d;
+  --color-gold-700: #8e6b2b;
+
+  --color-ink-primary: #f4f6f9;
+  --color-ink-secondary: #b4bfce;
+  --color-ink-muted: #8494a7;
+
+  --color-whatsapp: #25d366;
+  --color-whatsapp-hover: #1ebe57;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-navy-900);
+    color: var(--color-ink-primary);
+    scroll-padding-top: 5rem;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold-400);
+    outline-offset: 2px;
+  }
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f3e2ad 0%, #cfa857 52%, #9e7730 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #f3e2ad 0%, #cfa857 55%, #9d762f 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
